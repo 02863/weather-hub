@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Weather Hub</title>
+
+    <link rel="stylesheet" href="weather_style.css">
+
+</head>
+
+<body>
+    <div class="container">
+
+        <!-- Header -->
+        <header>
+            <h2>☁ Weather Hub</h2>
+
+            <div class="search">
+                <input id="city" type="text" placeholder="Search city...">
+                <button id="search">Search</button>
+                <button id="get_location-button">Get location</button>
+            </div>
+        </header>
+
+
+        <!-- Main Weather Section -->
+        <div class="weather-card">
+
+            <div class="weather-info">
+                <h2 id="city_name">City - Region, country</h2>
+                <h1 id="city_temp">Temperature</h1>
+                <h2 id="city_time">Localtime</h2>
+            </div>
+        </div>
+
+
+        <!-- Additional Information -->
+        <div class="info-section">
+
+            <div class="info-card">
+                <h1> Humidity</h1>
+                <h2 id="city_humidity">-/-</h2>
+            </div>
+
+            <div class="info-card">
+                <h1>Latitude</h1>
+                <h2 id="city_latitude">-/-</h2>
+            </div>
+
+            <div class="info-card">
+                <h1>Longitude</h1>
+                <h2 id="city_longitude">-/-</h2>
+            </div>
+
+            <div class="info-card">
+                <h1> Wind speed</h1>
+                <h1 id="city_wind">-/-</h1>
+
+            </div>
+
+        </div>
+        <div class="info-section2">
+
+            <div class="info-card">
+
+                <h2>Air Quality (AQI)</h2>
+
+                <div class="AQI">
+                    <p>CO:</p>
+                    <p id="city_co">-/-</p>
+                </div>
+
+                <div class="AQI">
+                    <p>SO2:</p>
+                    <p id="city_so2">-/-</p>
+                </div>
+
+                <div class="AQI">
+                    <p>NO2:</p>
+                    <p id="city_no2">-/-</p>
+                </div>
+            </div>
+
+            <div class="info-card">
+                <h2>Chance of Rain</h2>
+                <h1 id="city_rain">-/-</h1>
+            </div>
+
+            <div class="info-card">
+                <h2>Chance of Snow</h2>
+                <h1 id="city_snow">-/-</h1>
+            </div>
+
+            <div class="info-card">
+                <h1> Pressure (mb)</h1>
+                <h1 id="city_pressure">-/-</h1>
+
+            </div>
+
+        </div>
+
+    </div>
+    <script src="weather_api.js"></script>
+</body>
+
+</html>
